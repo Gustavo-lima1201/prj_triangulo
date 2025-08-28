@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Verificar Triângulo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Classificação de Triângulos</h2>
+        <form action="pages/prj_triangulo.php" method="post">
+            <label for="lado1">Lado 1:</label>
+            <input type="number" step="0.01" name="lado1" id="lado1" required>
+
+            <label for="lado2">Lado 2:</label>
+            <input type="number" step="0.01" name="lado2" id="lado2" required>
+
+            <label for="lado3">Lado 3:</label>
+            <input type="number" step="0.01" name="lado3" id="lado3" required>
+
+            <button type="submit">Verificar</button>
+        </form>
+    </div>
+</body>
+</html>
